@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 06:44",
+ "updated": "2026-11-29 11:41",
  "timezone": "Asia/Taipei",
  "stage": "live",
  "datasets": [
@@ -7,41 +7,41 @@
    "id": "O-B0076-001",
    "label": "海象測站清單",
    "ok": true,
-   "seconds": 2.1
+   "seconds": 2.3
   },
   {
    "id": "O-B0075-001",
    "label": "海象觀測（48 小時）",
    "ok": true,
-   "seconds": 12.8
+   "seconds": 10.3
   },
   {
    "id": "O-A0003-001",
    "label": "氣象觀測（署屬測站）",
    "ok": true,
-   "seconds": 7.0
+   "seconds": 3.5
   },
   {
    "id": "O-A0001-001",
    "label": "氣象觀測（自動站）",
    "ok": true,
-   "seconds": 7.9
+   "seconds": 4.8
   },
   {
    "id": "F-A0021-001",
    "label": "潮汐預報",
    "ok": true,
-   "seconds": 41.2
+   "seconds": 15.8
   },
   {
    "id": "F-D0047-037",
    "label": "鄉鎮天氣預報",
    "ok": true,
-   "seconds": 3.3
+   "seconds": 2.5
   }
  ],
  "archived": {
-  "marine": 36,
+  "marine": 30,
   "weather": 8
  }
 }
